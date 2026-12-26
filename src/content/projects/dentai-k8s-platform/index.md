@@ -55,4 +55,4 @@ The remaining cold-start bottleneck is pulling and unpacking the 9.6 GB vLLM ima
 
 ## Documentation
 
-Full architecture notes, manifests, deployment guide, and FinOps comparison are on the project documentation site: [DentAI K8s Platform docs](https://hungtran84.github.io/dentai-k8s-platform/). Source: github.com/hungtran84/dentai-k8s-platform.
+Full architecture notes, manifests, deployment guide, and FinOps comparison are on the project documentation site: [DentAI K8s Platform docs](https://hungtran84.github.io/dentai-k8s-platform/).
