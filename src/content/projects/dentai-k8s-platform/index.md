@@ -15,7 +15,6 @@ tags:
 - pgvector
 - FastAPI
 demoUrl: https://hungtran84.github.io/dentai-k8s-platform/
-repoUrl: https://github.com/hungtran84/dentai-k8s-platform
 ---
 
 DentAI K8s Platform is a self-hosted GenAI and RAG inference platform on AWS EKS. It keeps **vLLM** as the primary model and uses **Amazon Bedrock Nova Lite** only as a fallback, so users can chat at any hour without waiting for a GPU cold start, while idle GPU capacity scales back to zero.
@@ -56,4 +55,4 @@ The remaining cold-start bottleneck is pulling and unpacking the 9.6 GB vLLM ima
 
 ## Documentation
 
-Full architecture notes, manifests, deployment guide, and FinOps comparison are on the project documentation site: [DentAI K8s Platform docs](https://hungtran84.github.io/dentai-k8s-platform/). Source: [github.com/hungtran84/dentai-k8s-platform](https://github.com/hungtran84/dentai-k8s-platform).
+Full architecture notes, manifests, deployment guide, and FinOps comparison are on the project documentation site: [DentAI K8s Platform docs](https://hungtran84.github.io/dentai-k8s-platform/). Source: github.com/hungtran84/dentai-k8s-platform.
